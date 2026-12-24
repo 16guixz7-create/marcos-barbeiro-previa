@@ -1,0 +1,7 @@
+.previa-faixa { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: .25rem 1.25rem; padding: .35rem 1rem; background: #bfe9ff; color: #05131c; font: 400 .9375rem/1.4 "Instrument Sans", system-ui, sans-serif; position: relative; z-index: 60; }
+.previa-faixa p { margin: 0; }
+.previa-faixa a, .previa-faixa button, .previa-aviso button { min-height: 2.25rem; display: inline-flex; align-items: center; padding: 0; border: 0; background: none; color: inherit; font: inherit; font-weight: 650; text-decoration: underline; cursor: pointer; }
+.previa-faixa :focus-visible { outline: 3px solid #05131c; outline-offset: 2px; }
+.previa-aviso { position: fixed; z-index: 90; inset: auto 1rem 1rem; max-width: 34rem; margin-inline: auto; padding: 1rem 1.25rem; border-radius: 12px; background: #05131c; color: #eaf3f7; border: 1px solid #93a9b6; }
+.previa-aviso p { margin: 0 0 .5rem; overflow-wrap: anywhere; }
+body { position: relative; }
