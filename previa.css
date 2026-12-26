@@ -1,7 +1,15 @@
-.previa-faixa { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: .25rem 1.25rem; padding: .35rem 1rem; background: #bfe9ff; color: #05131c; font: 400 .9375rem/1.4 "Instrument Sans", system-ui, sans-serif; position: relative; z-index: 60; }
+.previa-faixa { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: .25rem 1.25rem; padding: .35rem 1rem; background: #fff; color: #0b1030; font: 400 .9375rem/1.4 "Instrument Sans", system-ui, sans-serif; position: relative; z-index: 60; text-align: center; }
 .previa-faixa p { margin: 0; }
 .previa-faixa a, .previa-faixa button, .previa-aviso button { min-height: 2.25rem; display: inline-flex; align-items: center; padding: 0; border: 0; background: none; color: inherit; font: inherit; font-weight: 650; text-decoration: underline; cursor: pointer; }
-.previa-faixa :focus-visible { outline: 3px solid #05131c; outline-offset: 2px; }
-.previa-aviso { position: fixed; z-index: 90; inset: auto 1rem 1rem; max-width: 34rem; margin-inline: auto; padding: 1rem 1.25rem; border-radius: 12px; background: #05131c; color: #eaf3f7; border: 1px solid #93a9b6; }
+.previa-faixa :focus-visible { outline: 3px solid #0b1030; outline-offset: 2px; }
+.previa-aviso { position: fixed; z-index: 90; inset: auto 1rem 1rem; max-width: 34rem; margin-inline: auto; padding: 1rem 1.25rem; border-radius: 12px; background: #0b1030; color: #fff; border: 1px solid #c3c8dc; }
 .previa-aviso p { margin: 0 0 .5rem; overflow-wrap: anywhere; }
 body { position: relative; }
+/* A abertura desconta a altura da faixa, para a bandeja caber na primeira tela. */
+body.inicio .mundos { min-height: max(calc(100svh - 3rem), 40rem); }
+@media (max-width: 899px) {
+  .previa-faixa { padding-block: .25rem 0; font-size: .875rem; row-gap: 0; }
+  body.inicio .mundos { min-height: max(calc(100svh - 5.6rem), 40rem); }
+  body.inicio .flutua .ferramenta { --alt: min(calc(100svh - 31rem), 118vw); }
+}
+@media (max-width: 899px) and (max-height: 700px) { body.inicio .mundos { min-height: 44rem; } body.inicio .flutua .ferramenta { --alt: 19rem; } }

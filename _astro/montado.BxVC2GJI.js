@@ -1,1 +1,0 @@
-import{a as e,o as t}from"./signals.module.C6JeI51l.js";function n(){let[n,r]=e(!1);return t(()=>r(!0),[]),n}export{n as t};
